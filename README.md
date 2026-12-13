@@ -10,6 +10,4 @@ I run **[TheCr8v](https://thecr8v.com)**, a fractional creative and marketing pr
 - Brand systems and guidelines as reusable templates
 - My corner of the web: [thecr8v.com](https://thecr8v.com) · [unfltd.ca](https://unfltd.ca)
 
-**Latest writing**
-
 **Off the clock:** former pro footballer. I think about systems like a midfielder.
